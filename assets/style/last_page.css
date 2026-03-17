@@ -1,0 +1,107 @@
+body{
+
+background:#071226;
+color:white;
+font-family:Segoe UI;
+
+}
+
+.hero{
+
+padding:120px 0;
+
+}
+
+.hero h1{
+
+font-size:55px;
+font-weight:700;
+
+}
+
+.blue{
+
+color:#3b82f6;
+
+}
+
+.hero p{
+
+color:#9aa4b2;
+margin:20px 0;
+
+}
+
+.code-box{
+
+background:#0f1b33;
+border-radius:12px;
+padding:25px;
+box-shadow:0 0 20px rgba(0,0,0,.5);
+color: white;
+
+}
+
+.section{
+
+margin-top:100px;
+
+}
+
+.card-box{
+
+background:#0f1b33;
+padding:30px;
+border-radius:15px;
+
+color: white;
+
+}
+
+.card-box p{
+
+color:#9aa4b2;
+color: white;
+
+}
+
+.price-card{
+
+background:#0f1b33;
+padding:35px;
+border-radius:15px;
+color: white;
+
+}
+
+.price-card h2{
+
+font-size:40px;
+
+}
+
+.popular{
+
+border:2px solid #2563eb;
+
+}
+
+.review{
+
+background:#0f1b33;
+padding:25px;
+border-radius:15px;
+color: white;
+}
+
+footer{
+
+margin-top:100px;
+padding:40px 0;
+border-top:1px solid #1f2a44;
+color:#9aa4b2;
+
+}
+.STAR{
+    color: yellow;
+}

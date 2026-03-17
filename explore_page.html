@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MICRO LEARNING</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./assets/style/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/style/style.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg text-light border-custm">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center text-light" href="#">
+                <span class="py-1 px-2 icon-nav rounded-3"><i class="fa-solid fa-laptop-code"></i></span>
+                <h2 class="ms-3 fw-bold">BugFix Academy</h2>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+                    <li class="nav-item">
+                        <a class="nav-link" href="vedios.html">courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pro_page.html">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="saved.html">Saved_Vedio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="explore_page.html">Community</a>
+                    </li>
+
+                </ul>
+                <form class="w-25 py-2 px-3 rounded-4 d-flex align-items-center rounded-pill">
+
+                    <i class="fa-solid fa-magnifying-glass me-2"></i>
+
+                    <input type="text" placeholder="Search" class="text-light w-100">
+
+                </form>
+            </div>
+        </div>
+
+    </nav>
+
+    <div class="container-fluid mt-4">
+        <div class="row justify-content-between">
+            <div class="col-lg-3 col-md-12 filters mb-4">
+                <h4 class="mt-0">
+                    <i class="fa-solid fa-bars-staggered fs-5 text-primary  icon-filter"></i>
+                    Filters
+                </h4>
+                <div>
+                    <p class="upper-p mt-3">Category</p>
+
+                    <label class="mb-4 custom-checkbox checked">
+                        <input id="html" type="checkbox" checked>
+                        <span class="checkmark"></span>
+                        HTML
+                    </label>
+                    <label class="mb-4 custom-checkbox">
+                        <input id="css" type="checkbox">
+                        <span class="checkmark"></span>
+                        CSS
+                    </label>
+                    <label class="mb-4 custom-checkbox">
+                        <input id="javascript" type="checkbox">
+                        <span class="checkmark"></span>
+                        JavaScript
+                    </label>
+                </div>
+                <div class="mb-5">
+                    <p class="upper-p mt-3">DIFFICULTY</p>
+
+                    <label class="mb-4 custom-radio selected">
+                        <input id="html" type="radio">
+                        <span class="checkmark"></span>
+                        Beginner
+                    </label>
+                    <label class="mb-4 custom-radio">
+                        <input id="css" type="radio">
+                        <span class="checkmark"></span>
+                        Intermediate
+                    </label>
+                    <label class="mb-4 custom-radio">
+                        <input id="javascript" type="radio">
+                        <span class="checkmark"></span>
+                        Pro
+                    </label>
+                </div>
+                <div class="unlock p-4 mt-4">
+                    <h6 id="header">PRO MEMBER</h6>
+                    <h2 class="fw-bold perm">Unlock 500 + premium</h2>
+                    <p>Fixes</p>
+                    <button class="w-100 border-0 fw-bold">Upgrade Now</button>
+                </div>
+            </div>
+
+            <div class="col-lg-8 col-md-12 search-results">
+                <div class="home-result d-flex gap-3">
+                    <p>HOME</p>
+                    <Span>&gt;</Span>
+                    <p>SEARCH REAULTS</p>
+                </div>
+
+                <h2 class="fw-bold fs-1">Search results for '<b class="fw-bolder">JavaScript</b>'</h2>
+                <p class="found fs-5 mb-4">Found 42 matching solutions for your query</p>
+
+                <ul class="d-flex gap-3 border-custm">
+                    <li class="pb-3 active" id="resul-all"><a href="" class="activeText">All Results</a></li>
+                    <li id="bug"><a href="#">Bug Fixes</a></li>
+                    <li id="tutor"><a href="#" >Tutorials</a></li>
+                </ul>
+
+
+
+                <div class="search-page" id="search-hidden">
+                    <div class="content-box mt-4 p-4">
+                        <div class="box-head d-flex justify-content-between">
+                            <p class="py-1 px-3 rounded-3">INTERMEDIATE</p>
+                            <p class="clock-icon"><i class="fa-solid fa-clock"></i> 2 min ago</p>
+                        </div>
+                        <h2 class="py-2  text-cutsomize">How to fix <span class="js-import rounded-3">JavaScript</span> "Uncought
+                            TypeError
+                            :Cannot Read Probertiy Of Undefined "
+                        </h2>
+                        <p class="fs-6 fs-md-4">This common <i>javascript</i> error occurs when you try to access aproperty or call a
+                            method on an
+                            undefined object. Use Optional chaining (?.) Or nullish coaliscing (??) safely... </p>
+
+                        <div class="pt-2 d-flex justify-content-between">
+                            <div class="solution-icon position-relative d-flex">
+                                <img class=""
+                                    src="./assets/images/pngtree-colorful-cartoon-face-for-children-png-image_15138190.png"
+                                    alt="">
+                                <img class="position-absolute img-icon"
+                                    src="./assets/images/pngtree-cartoon-little-girl-happy-face-expression-png-image_17778978.webp"
+                                    alt="">
+                                <p class="ps-5 sub-paragrahp">12 solution submitted</p>
+                            </div>
+                            <a href="vedios.html" class="view">View Fix <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="content-box mt-4 p-4">
+                        <div class="box-head d-flex justify-content-between">
+                            <p class="py-1 px-3 rounded-3 beginner">BEGINNER</p>
+                            <p class="clock-icon"><i class="fa-solid fa-clock"></i> 1 hour ago</p>
+                        </div>
+                        <h2 class="py-2 text-cutsomize">Parsing Json in<span class="js-import rounded-3">JavaScript</span>
+                            Correctly
+                        </h2>
+                        <p>Learn how to handle invalid JSON in <i>javascript</i> without craching your entier
+                            application
+                            using try-catch blick and robust
+                            validation techniques...</p>
+
+                        <div class="pt-2 d-flex justify-content-between">
+                            <div class="solution-icon position-relative d-flex">
+                                <img class=""
+                                    src="./assets/images/pngtree-cartoon-little-girl-happy-face-expression-png-image_17778978.webp"
+                                    alt="">
+                                <p class="ps-5 sub-paragrahp">5 solution submitted</p>
+                            </div>
+                            <a href="vedios.html" class="view">View Fix <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="content-box mt-4 p-4 mb-5">
+                        <div class="box-head d-flex justify-content-between">
+                            <p class="py-1 px-3 rounded-3 pro">PRO</p>
+                            <p class="clock-icon"><i class="fa-solid fa-clock"></i> 5 hours ago</p>
+                        </div>
+                        <h2 class="py-2 text-cutsomize">Memory leaks in <span class="js-import rounded-3">JavaScript</span> event
+                            listeners
+                        </h2>
+                        <p>Advanced debuging for <i>javascript</i> application , identifying detached DOM nodes and
+                            clearing
+                            timers/intervals to prevent heap exhaustion in heavy client-side apps...
+                            method on an
+                            undefined object. Use Optional chaining (?.) Or nullish coaliscing (??) safely... </p>
+
+                        <div class="pt-2 d-flex justify-content-between">
+                            <div class="solution-icon position-relative d-flex">
+                                <img class=""
+                                    src="./assets/images/pngtree-cartoon-little-girl-happy-face-expression-png-image_17778978.webp"
+                                    alt="">
+                                <img class="position-absolute img-icon"
+                                    src="./assets/images/pngtree-colorful-cartoon-face-for-children-png-image_15138190.png"
+                                    alt="">
+
+                                <img class="img-icon3 position-absolute"
+                                    src="./assets/images/pngtree-cartoon-little-girl-happy-face-expression-png-image_17778978.webp"
+                                    alt="">
+
+                                <p class="ps-5 sub-paragrahp ">28 solution submitted</p>
+                            </div>
+                            <a href="vedios.html" class="view">View Fix <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="bug-fix mt-5 d-none mb-5" id="bugFix">
+                    <div class="bug-box p-4 mb-4">
+                        <div class="box-head d-flex justify-content-between">
+                            <p class="py-1 px-3 rounded-3 bug1 text-light">CRITICAL BUG</p>
+                            <p class="clock-icon"><i class="fa-solid fa-clock"></i> 2 m ago</p>
+                        </div>
+                        <h2 class="py-2 text-cutsomize">Fix: "Uncaught TypeError" on button click </h2>
+                        <p class="bug-p">Common React state issue. See how to safley check object properties...</p>
+                        <div class="bug-foot d-flex justify-content-between">
+                            <div>
+                                <i class="fa-solid fa-arrow-up"></i>
+                                <span class="me-3">189</span>
+                                <i class="fa-solid fa-message"></i>
+                                23 solutions
+                            </div>
+                            <div>
+                                <a href="vedios.html" class="view">View Fix <i class="fa-solid fa-arrow-right-long"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bug-box p-4 mb-4">
+                        <div class="box-head d-flex justify-content-between">
+                            <p class="py-1 px-3 rounded-3 bug2 text-light">MODERATE BUG</p>
+                            <p class="clock-icon"><i class="fa-solid fa-clock"></i> 1h ago</p>
+                        </div>
+                        <h2 class="py-2 fs-3">ISSUE: JSON parsing failing on specefic input </h2>
+                        <p class="bug-p">Handle invalid JSON with try-catch and schema validation...</p>
+                        <div class="bug-foot d-flex justify-content-between">
+                            <div>
+                                <i class="fa-solid fa-arrow-up"></i>
+                                <span class="me-3">95</span>
+                                <i class="fa-solid fa-message"></i>
+                                12 solutions
+                            </div>
+                            <div>
+                                <a href="vedios.html" class="view">View Fix <i class="fa-solid fa-arrow-right-long"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bug-box p-4">
+                        <div class="box-head d-flex justify-content-between">
+                            <p class="py-1 px-3 rounded-3 bug3 text-light">MINOR BUG</p>
+                            <p class="clock-icon"><i class="fa-solid fa-clock"></i> 2 m ago</p>
+                        </div>
+                        <h2 class="py-2 fs-3 ">Fix: "Uncaught TypeError" on button click </h2>
+                        <p class="bug-p">Common React state issue. See how to safley check object properties...</p>
+                        <div class="bug-foot d-flex justify-content-between">
+                            <div>
+                                <i class="fa-solid fa-arrow-up"></i>
+                                <span class="me-3">189</span>
+                                <i class="fa-solid fa-message"></i>
+                                12 solutions
+                            </div>
+                            <div>
+                                <a href="vedios.html" class="view">View Fix <i class="fa-solid fa-arrow-right-long"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+
+                <div class="tutorials d-none" id="tutorial">
+                    <div class="tutorial-box p-4 mb-4">
+                        <div class="d-flex justify-content-between">
+                            <p class="py-1 px-3 rounded-3 tutorial1 text-light custom-found">FOUNDATION COURSES</p>
+                            <p class="clock-icon"><i class="fa-solid fa-clock"></i> 2 days ago</p>
+                        </div>
+                        <div
+                            class="js p-2 d-flex justify-content-center align-items-center mb-3 rounded-3 position-relative">
+                            <p>JS</p>
+                            <span class="position-absolute  js-icon py-2 px-3 rounded-3"><i
+                                    class="fa-solid fa-wrench"></i></span>
+                            <!-- <i class="fa-brands fa-reacteurope"></i> -->
+                        </div>
+
+                        <h2 class="py-2 text-cutsomize">The Complete Guide to Async/Await</h2>
+                        <p class="bug-p">A deep dive into manaing asynchrnous code from scratch...</p>
+                        <div class="bug-foot d-flex justify-content-between">
+                            <div class="custom-div">
+                                <i class="fa-solid fa-clock"></i>
+                                <span class="me-3">15 min read</span>
+                                <i class="fa-solid fa-list-ul"></i>
+                                3 Exercises
+                            </div>
+                            <div>
+                                <a href="" class="start-js text-light py-2 px-3 rounded-3 cutom-link">Start Learning</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="tutorial-box p-4 mb-5">
+                        <div class="d-flex justify-content-between">
+                            <p class="py-1 px-3 rounded-3 tutorial2 text-light custom-found">FOUNDATION COURSES</p>
+                            <p class="clock-icon"><i class="fa-solid fa-clock"></i> 1 week ago</p>
+                        </div>
+                        <div
+                            class="js p-2 d-flex justify-content-center align-items-center mb-3 rounded-3 position-relative">
+                            <p>
+                                <i class="fa-brands fa-reacteurope"></i>
+                            </p>
+                            <span class="position-absolute  js-icon py-2 px-3 rounded-3"><i
+                                    class="fa-solid fa-layer-group"></i></span>
+
+                        </div>
+
+                        <h2 class="py-2 text-cutsomize">Mastering React Performance Profiling</h2>
+                        <p class="bug-p">
+                            Learn advanced debugging and oprimization techniques for smooth UI...
+                        </p>
+                        <div class="bug-foot d-flex justify-content-between">
+                            <div class="custom-div">
+                                <i class="fa-solid fa-clock"></i>
+                                <span class="me-3">25 min read</span>
+                                4.9
+                                <i class="fa-solid fa-star text-warning"></i>
+                                (320)
+                            </div>
+                            <div>
+                                <a href="" class="start-js text-light py-2 px-3 rounded-3 cutom-link">Start Learning</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
